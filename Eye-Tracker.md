@@ -8,6 +8,7 @@ Under the 'Eye Tracking' menu, make sure 'Control Mouse' is selected, and then s
 Click using voice commands in the [mouse module.](https://github.com/dwiel/talon_community/blob/master/misc/mouse.py) or by making a pop noise, [pop noise module here](https://github.com/dwiel/talon_community/blob/master/noise/pop.py).
 
 ### How can I adjust the velocity setting (move cursor more or less with head movements)?
+Adjusting the velocity can be done by modifying the `eye_mouse.config.velocity` values, e.g. below where horizontal=150, vertical=225:
 ```
 from talon_plugins import eye_mouse, Point2d
 eye_mouse.config.velocity = Point2d(150, 225)
