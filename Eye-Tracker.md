@@ -4,7 +4,7 @@
 #### Calibrating the eye tracker
 Under the 'Eye Tracking' menu, make sure 'Control Mouse' is selected, and then select 'Calibrate'. Alternatively, use the voice commands in the [eye control module](https://github.com/dwiel/talon_community/blob/master/misc/eye_control.py).
 
-![screenshot](eye_tracker_menu.png)
+![eye tracker menu ;screenshot](eye_tracker_menu.png)
 
 Look at each dot until it disappears, and there should be 9 total dots. Exiting early could mean there is something environmentally wrong that is preventing the eye tracker itself from calibrating.
 
