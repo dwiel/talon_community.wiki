@@ -33,6 +33,6 @@ Turn on the debug overlay using the [voice command.](https://github.com/dwiel/ta
 #### I'm looking at the same place, but the mouse is jumping around. 
 This probably means the eye tracking conditions are bad. Consider making adjustments to the following and run calibration again:
 * Lighting - make sure your face is well lit. Low, back, or side lighting can all create poor results. Try opening or closing curtains, add a lamp behind our monitor, etc.
-* Angle - make sure tracker is mounted on your monitor below eye level. If the angle is too extreme, the tracker won't be able to see your eyes.
+* Angle - make sure tracker is mounted on your monitor below eye level. If the angle is too extreme, the tracker won't be able to see your eyes (see diagram below).
 ![eye tracker angle diagram](angle.png)
 * Distance - make sure you are the appropriate distance from the monitor and tracker.
