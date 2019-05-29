@@ -1,7 +1,7 @@
 The **Logitech Spotlight** is an inexpensive, off-the-shelf hands-free pointing device:
 https://www.logitech.com/en-us/product/spotlight-presentation-remote
 
-If you don't have neck problems, definitely consider it.
+If you don't have neck problems, definitely consider it. But your friends will be much more impressed if you use eye-tracking.
 
 * To use it, first install your Spotlight using Logitech’s excellent included instructions.
 * Once you’ve verified that your Spotlight is working correctly, adjust some settings.
