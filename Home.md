@@ -1,3 +1,3 @@
 Welcome to the talon_community wiki!
-
+[Installation](https://github.com/dwiel/talon_community/wiki/Installation)
 [Eye Tracker](https://github.com/dwiel/talon_community/wiki/Eye-Tracker)
