@@ -24,6 +24,6 @@ If you don't have neck problems, definitely consider it.
     * ![Pebble locked-in](https://github.com/dwiel/talon_community/wiki//spotlight_strapped_in.jpeg)
     * Check to make sure that the highlight is continuously pressed.
 * Slip the Spotlight underneath your headset's headband. Shaving your head is optional.
-    * ![Spotlight + headphones + head](https://github.com/dwiel/talon_community/wiki//spotlight_under_headphones.jpeg)
+    * ![Spotlight + headphones + head](https://github.com/dwiel/talon_community/wiki//spotlight_under_headphones.png)
     * Check to make sure that the highlight is continuously pressed.
 * Use talonvoice's spoken commands or pops and hisses to simulate mouse buttons.
