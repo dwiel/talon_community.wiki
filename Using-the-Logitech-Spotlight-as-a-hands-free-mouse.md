@@ -17,11 +17,13 @@ If you don't have neck problems, definitely consider it.
     * ![Respectable pointer](https://github.com/dwiel/talon_community/wiki/spotlight_flashy_pointer.jpg)
 * The idea now is to clamp down the highlight button in order to make it work more like a mouse.
     * You'll need a rubber band and a pebble or other flat, hard object that is smaller than the top button of your Spotlight.
-    * ![](https://github.com/dwiel/talon_community/wiki//spotlight_tools.jpeg)
+    * ![Tools you'll need](https://github.com/dwiel/talon_community/wiki//spotlight_tools.jpeg)
     * First wrap the rubber band tightly around your Spotlight.
-    * ![](https://github.com/dwiel/talon_community/wiki//spotlight_strapped.jpeg)
+    * ![Rubber band wrapped, check!](https://github.com/dwiel/talon_community/wiki//spotlight_strapped.jpeg)
     * Now slip the pebble under the rubber band - that's just to say you don't want to wrap the rubber band around your Spotlight _too_ tightly.
-    * ![](https://github.com/dwiel/talon_community/wiki//spotlight_strapped_in.jpeg)
+    * ![Pebble locked-in](https://github.com/dwiel/talon_community/wiki//spotlight_strapped_in.jpeg)
     * Check to make sure that the highlight is continuously pressed.
 * Slip the Spotlight underneath your headset's headband. Shaving your head is optional.
+    * ![Spotlight + headphones + head](https://github.com/dwiel/talon_community/wiki//spotlight_under_headphones.jpeg)
+    * Check to make sure that the highlight is continuously pressed.
 * Use talonvoice's spoken commands or pops and hisses to simulate mouse buttons.
