@@ -5,3 +5,5 @@ Welcome to the talon_community wiki!
 [Eye Tracker](https://github.com/dwiel/talon_community/wiki/Eye-Tracker)
 
 [Using the Logitech Spotlight as a hands-free mouse](https://github.com/dwiel/talon_community/wiki/Using-the-Logitech-Spotlight-as-a-hands-free-mouse)
+
+[Mouse commands](https://github.com/dwiel/talon_community/wiki/Mouse-commands)
