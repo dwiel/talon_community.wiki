@@ -1,7 +1,7 @@
 The **Logitech Spotlight** is an inexpensive, off-the-shelf hands-free pointing device:
 https://www.logitech.com/en-us/product/spotlight-presentation-remote
 
-If you don't have neck problems, definitely consider it. But your friends will be much more impressed if you use eye-tracking.
+If you don't have neck problems, definitely consider it!
 
 * To use it, first install your Spotlight using Logitech’s excellent included instructions.
 * Once you’ve verified that your Spotlight is working correctly, adjust some settings.
@@ -23,7 +23,7 @@ If you don't have neck problems, definitely consider it. But your friends will b
     * Now slip the pebble under the rubber band - that's just to say you don't want to wrap the rubber band around your Spotlight _too_ tightly.
     * ![Pebble locked-in](https://github.com/dwiel/talon_community/wiki//spotlight_strapped_in.jpeg)
     * Check to make sure that the highlight is continuously pressed.
-* Slip the Spotlight underneath your headset's headband. Shaving your head is optional.
+* Slip the Spotlight underneath your headset's headband.
     * ![Spotlight + headphones + head](https://github.com/dwiel/talon_community/wiki//spotlight_under_headphones.png)
     * Check to make sure that the highlight is continuously pressed.
 * Use talonvoice's spoken commands or pops and hisses to simulate mouse buttons.
