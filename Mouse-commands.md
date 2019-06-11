@@ -1,5 +1,3 @@
-From talon_community/misc/mouse.py:
-
 # Spoken
 * **righty**: (delayed) right click
 * **click**: (delayed) left click
