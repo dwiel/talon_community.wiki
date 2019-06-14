@@ -10,7 +10,7 @@
 * **(make a popping noise)** left click
 * **(make a continuous hissing noise)** drag and release
 
-### Exercises
+# Exercises
 * Click on your favorite web browser in the Dock using **click** or by making a **popping noise**.
 ![Click to open Chrome](https://github.com/dwiel/talon_community/wiki/click_on_chrome.png)
 * Practice selecting words on the page using **dubclick**.
