@@ -1,5 +1,5 @@
 # Spoken
-From talon_community/misc/mouse.py:
+From misc/mouse.py:
 * **righty**: (delayed) right click
 * **click**: (delayed) left click
 * **dubclick**: (delayed) double click
