@@ -7,3 +7,6 @@ Welcome to the talon_community wiki!
 [Using the Logitech Spotlight as a hands-free mouse](https://github.com/dwiel/talon_community/wiki/Using-the-Logitech-Spotlight-as-a-hands-free-mouse)
 
 [Mouse commands](https://github.com/dwiel/talon_community/wiki/Mouse-commands)
+
+[Scrolling](https://github.com/dwiel/talon_community/wiki/Scrolling)
+
