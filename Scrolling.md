@@ -4,4 +4,3 @@
 * **scroll way up**
 * **page up**
 * **page down**
-* **search**
