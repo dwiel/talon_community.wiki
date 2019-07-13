@@ -1,6 +1,6 @@
 Adapted from aegis:
 
-Literally a random $10 wired headset that isn’t *too* garbage will outperform a Macbook’s built-in microphone.
+A random $10 wired headset will outperform a Macbook’s built-in microphone.
 
 If you need a better mic and you’re ready to invest, the [Blue Yeti](https://www.bluedesigns.com/products/yeti/) is a no-brainer for around $100 - it’s simple because it’s a single USB plug and just works and is about as high quality as you’ll get. After the Yeti the only mic recommendations I have are for situations with high background noise.
 
