@@ -12,3 +12,5 @@ Welcome to the talon_community wiki!
 
 [Scrolling](https://github.com/dwiel/talon_community/wiki/Scrolling)
 
+[Turning Dragon and Talon on and off](https://github.com/dwiel/talon_community/wiki/Turning-Dragon-and-Talon-on-and-off)
+
