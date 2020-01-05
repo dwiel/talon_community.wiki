@@ -22,7 +22,7 @@ eye_mouse.config.velocity = eye_mouse.Point2d(150, 225)
 Yes, some users will use foot pedals to click, or clickers on trackball or rollermouse.
 
 #### Can I use the eye tracker while wearing glasses?
-Unfortunately, wearing glasses can interfere with the eye tracker. The glare from glasses can be problematic and reduce precision and accuracy of the eye tracker.
+Yes! It does depend on your prescription and lighting, however. If you are having trouble with eye tracking precision while wearing glasses, check the Camera view to see if they are causing glare. It's important you don't have any point light sources behind your monitor (like a lamp) reflecting off of headphones or glasses, as this can interfere with the sensor.
 
 #### Can the eye tracker be used with one eye or a lazy eye?
 Yes! There are separate gaze targets for each eye. It's also possible to mask out one eye so the other isn't even considered.
